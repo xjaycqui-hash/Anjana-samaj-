@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANJANA CHAUDHARY SAMAJ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#092d25;color:#fff5d8;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:#061f1a;border-bottom:2px solid #c9a54b}
+.logo{width:75px;height:75px;border:2px solid #d6b45b;border-radius:50%;margin:auto;display:grid;place-items:center;font-size:32px;color:#e2c16b}
+h1{font-size:24px;color:#e5c56d;margin:15px 0 5px}
+.tag{color:#f7e8bd;font-size:14px}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;padding:15px}
+nav a{color:#f1d17a;text-decoration:none;border:1px solid #b99a4c;padding:9px 12px;border-radius:20px;font-size:13px}
+.hero{text-align:center;padding:40px 18px}
+.hero h2{font-size:28px;color:#e5c56d}
+.hero p{line-height:1.8;color:#f3e7c9}
+.btn{display:inline-block;background:#d5b45e;color:#092d25;padding:12px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:8px}
+section{padding:25px 17px;max-width:850px;margin:auto}
+h2{color:#e5c56d;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.card{border:1px solid #b99a4c;border-radius:12px;padding:20px 12px;text-align:center;background:#103b30}
+.card h3{color:#e5c56d}
+.card p{font-size:13px;line-height:1.6}
+form{background:#103b30;border:1px solid #b99a4c;padding:18px;border-radius:12px}
+input,select,textarea{width:100%;padding:12px;margin:7px 0 14px;border:1px solid #b99a4c;border-radius:7px;background:#f8f1dc;color:#17352b}
+button{background:#d5b45e;color:#092d25;border:0;border-radius:8px;padding:12px 20px;font-weight:bold}
+footer{text-align:center;padding:25px;background:#061f1a;color:#e5c56d;margin-top:30px}
+.note{font-size:12px;color:#e8d9b2;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">अ</div>
+<h1>ANJANA CHAUDHARY SAMAJ</h1>
+<div class="tag">DIGITAL PARIVAR</div>
+<p>एक पहचान। एक परिवार। एक समाज।</p>
+</header>
+
+<nav>
+<a href="#home">मुख्य पृष्ठ</a>
+<a href="#parivar">परिवार</a>
+<a href="#vansh">वंशावली</a>
+<a href="#rishta">रिश्ता परिचय</a>
+<a href="#sampark">संपर्क</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>हमारी विरासत, हमारा गौरव</h2>
+<p>अपने समाज को डिजिटल रूप से जोड़ने की एक पहल।<br>
+परिवारों की पहचान, रिश्तों की जानकारी और समाज की एकता।</p>
+<a class="btn" href="#parivar">परिवार जोड़ें</a>
+<a class="btn" href="#rishta">रिश्ता परिचय</a>
+</div>
+
+<section id="parivar">
+<h2>परिवार परिचय</h2>
+<div class="grid">
+<div class="card"><h3>परिवार रजिस्टर</h3><p>परिवार और सदस्यों का विवरण</p></div>
+<div class="card"><h3>गाँव की जानकारी</h3><p>गाँव और गोत्र के अनुसार जानकारी</p></div>
+<div class="card"><h3>सदस्य विवरण</h3><p>परिवार के सदस्यों का परिचय</p></div>
+</div>
+</section>
+
+<section id="vansh">
+<h2>हमारी वंशावली</h2>
+<div class="card">
+<h3>परिवार वृक्ष</h3>
+<p>दादा-दादी, माता-पिता, भाई-बहन, चाचा, बुआ, मामा और अन्य रिश्तों की जानकारी।</p>
+<p>परिवार की अनुमति से वंशावली तैयार की जाएगी।</p>
+</div>
+</section>
+
+<section id="rishta">
+<h2>रिश्ता परिचय</h2>
+<div class="grid">
+<div class="card"><h3>विवाह परिचय</h3><p>वयस्क युवक-युवतियों के लिए सहमति आधारित परिचय।</p></div>
+<div class="card"><h3>आटा-साटा जानकारी</h3><p>दोनों परिवारों के रिश्तों और उनकी स्थिति का रिकॉर्ड।</p></div>
+<div class="card"><h3>रिश्तों का इतिहास</h3><p>सगाई, विवाह और टूटे रिश्तों का गोपनीय रिकॉर्ड।</p></div>
+</div>
+</section>
+
+<section id="sampark">
+<h2>परिवार पंजीकरण</h2>
+<form onsubmit="event.preventDefault();alert('यह अभी डेमो फॉर्म है। आपका डेटा सेव नहीं हुआ है।');">
+<label>परिवार का नाम</label>
+<input required placeholder="परिवार का नाम">
+<label>गाँव</label>
+<input required placeholder="गाँव का नाम">
+<label>गोत्र</label>
+<input placeholder="गोत्र">
+<label>परिवार के मुखिया का नाम</label>
+<input placeholder="नाम">
+<label>मोबाइल नंबर</label>
+<input type="tel" placeholder="मोबाइल नंबर">
+<p class="note">यह केवल शुरुआती डेमो है। अभी जानकारी किसी डेटाबेस में सेव नहीं होती।</p>
+<button type="submit">डेमो देखें</button>
+</form>
+</section>
+
+<footer>
+<p>ANJANA CHAUDHARY SAMAJ</p>
+<p>हमारी विरासत, हमारा गौरव</p>
+</footer>
+</body>
+</html>
+￼Enter
